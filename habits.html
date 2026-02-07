@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Habits – SilentSave</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>🌱 Your Habits</h1>
+<div class="grid">
+
+<div class="card">
+<h2>• Night-time</h2>
+<label><input type="checkbox" id="night_tv"> TV plugged overnight</label>
+<label><input type="checkbox" id="night_charger"> Chargers left plugged</label>
+<label><input type="checkbox" id="night_router"> Wi-Fi runs all night</label>
+</div>
+
+<div class="card">
+<h2>• Daytime</h2>
+<label><input type="checkbox" id="empty_home"> Empty home, switches ON</label>
+<label><input type="checkbox" id="standby_appliances"> Devices on standby</label>
+</div>
+
+<div class="card">
+<h2>• Kitchen</h2>
+<label><input type="checkbox" id="fridge_open"> Fridge opened often</label>
+<label><input type="checkbox" id="kitchen_switches"> Kitchen switches ON</label>
+</div>
+
+<div class="card">
+<h2>• Seasonal</h2>
+<label><input type="checkbox" id="season_fan"> Fan unnecessary use</label>
+<label><input type="checkbox" id="season_ac"> AC longer than needed</label>
+</div>
+
+<div class="card">
+<h2>• Mindset</h2>
+<label><input type="checkbox" id="lazy_switch"> Forget to switch OFF</label>
+<label><input type="checkbox" id="low_priority"> Energy saving low priority</label>
+</div>
+<div class="card">
+    <button onclick="saveHabits()">Analyze</button>
+
+
+  </div>
+</div>
+
+<script src="habits.js"></script>
+</body>
+</html>

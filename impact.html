@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Impact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🌍 Impact</h1>
+
+<div class="grid">
+
+  <!-- Card 1 -->
+  <div class="card">
+    <h2>• Impact Visualization</h2>
+
+    <div class="impact-row">
+      <span>Before Smart Prevention</span>
+      <div class="impact-track">
+        <div class="impact-bar red" id="beforeBar"></div>
+      </div>
+      <small id="beforeText">–</small>
+    </div>
+
+    <div class="impact-row">
+      <span>After Smart Prevention</span>
+      <div class="impact-track">
+        <div class="impact-bar green" id="afterBar"></div>
+      </div>
+      <small id="afterText">–</small>
+    </div>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="card">
+    <h2>• Environmental Impact</h2>
+
+    <div class="tree-visual">
+      <div class="tree-icon">🌳</div>
+      <div class="tree-icon">🌳</div>
+      <div class="tree-icon">🌳</div>
+    </div>
+
+    <p class="tree-text" id="treeText">
+      Analyze your habits to see nature smile 🌱
+    </p>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="card">
+    <h2>• Carbon Footprint Reduction</h2>
+
+    <div class="cloud-area">
+      <div class="cloud big" id="cloudBefore">CO₂</div>
+      <div class="arrow">➡️</div>
+      <div class="cloud small" id="cloudAfter">CO₂</div>
+    </div>
+
+    <p class="co2-text" id="co2Text">
+      CO₂ emissions visualization
+    </p>
+  </div>
+
+</div>
+<br>
+<br>
+<br>
+<button onclick="goReminder()">Set Reminder</button>
+
+<script src="impact.js"></script>
+</body>
+</html>

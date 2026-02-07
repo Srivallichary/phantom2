@@ -1,0 +1,306 @@
+
+/* ===== GLOBAL ===== */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(120deg, #f1f8e9, #e3f2fd);
+  margin: 0;
+  padding: 30px;
+}
+
+h1 {
+  text-align: center;
+  color: #2e7d32;
+}
+
+p.subtitle {
+  text-align: center;
+  color: #444;
+}
+
+/* ===== GRID ===== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 28px;
+  margin-top: 40px;
+}
+
+/* ===== CARD (HAND-DRAWN STYLE) ===== */
+.card {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 16px;
+
+  /* DOTTED / SKETCH BORDER */
+  border: 2px dashed #2e7d32;
+
+  /* ANIME / DRAWN SHADOW */
+  box-shadow:
+4px 4px 0 #2e7d32,
+    8px 8px 0 #a5d6a7;
+
+  transition: transform 0.15s ease;
+}
+
+.card:hover {
+  transform: translate(-10px, -10px);
+    box-shadow:
+    15px 15px 0 #2e7d32,
+    25px 25px 0 #a5d6a7;
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #1b5e20;
+}
+
+/* ===== LABELS ===== */
+label {
+  display: block;
+  margin: 12px 0;
+  cursor: pointer;
+  line-height: 1.4;
+}
+
+/* ===== BUTTONS ===== */
+button {
+  width: 100%;
+  padding: 15px;
+  background: #2e7d32;
+  color: rgb(255, 255, 227);
+  border: 2px solid #1b5e20;
+  border-radius: 12px;
+  font-size: 1em;
+  cursor: pointer;
+  
+
+  /* DRAWN BUTTON SHADOW */
+  box-shadow: 3px 3px 0 #1b5e20;
+}
+
+button:hover {
+  background: #1b5e20;
+  transform: translate(-1px, -1px);
+}
+
+/* ===== TEXT STATES ===== */
+.danger {
+  color: #c62828;
+  font-weight: bold;
+}
+
+.safe {
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+.hint {
+  font-size: 0.9em;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+/* ===== IMPACT SECTION (SPECIAL) ===== */
+.chart {
+  width: 100%;
+  margin-top: 15px;
+}
+
+.bar {
+  padding: 12px;
+  margin-top: 10px;
+  color: rgb(243, 255, 228);
+  border-radius: 10px;
+  font-weight: bold;
+  text-align: center;
+
+  /* DRAWN BAR SHADOW */
+  box-shadow: 3px 3px 0 rgba(0,0,0,0.25);
+}
+
+.red {
+  background: repeating-linear-gradient(
+    45deg,
+    #ff4b4b,
+    #ff4b4b 10px,
+    #ff0000 10px,
+    #ff0000 20px
+  );
+}
+
+.green {
+  background: repeating-linear-gradient(
+    45deg,
+    #00c853,
+    #00c853 10px,
+    #009624 10px,
+    #009624 20px
+  );
+}
+
+/* ===== IMPACT VISUALIZATION ===== */
+.impact-row {
+  margin: 20px 0;
+}
+
+.impact-track {
+  width: 100%;
+  height: 22px;
+  background: #e0e0e0;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px dashed #999;
+}
+
+.impact-bar {
+  height: 100%;
+  width: 0%;
+  transition: width 1.2s ease-in-out;
+}
+
+.impact-row span {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.impact-row small {
+  display: block;
+  margin-top: 6px;
+  color: #444;
+}
+
+.red {
+  background: repeating-linear-gradient(
+    45deg,
+    #ff4b4b,
+    #ff4b4b 10px,
+    #ff0000 10px,
+    #ff0000 20px
+  );
+}
+
+.green {
+  background: repeating-linear-gradient(
+    45deg,
+    #00c853,
+    #00c853 10px,
+    #009624 10px,
+    #009624 20px
+  );
+}
+
+/* ===== TREE SAVED VISUAL ===== */
+.tree-card {
+  text-align: center;
+}
+
+.tree-visual {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  font-size: 2.5em;
+  margin: 15px 0;
+}
+
+.tree-icon {
+  opacity: 0.3;
+  transform: scale(0.8);
+  transition: all 0.8s ease;
+}
+
+.tree-icon.active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.tree-text {
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+/* ===== CO2 CLOUD VISUAL ===== */
+.cloud-area {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.cloud {
+  background: #ccc;
+  border-radius: 50px;
+  padding: 20px 30px;
+  font-weight: bold;
+  transition: all 1.2s ease;
+  box-shadow: inset -5px -5px 0 rgba(0,0,0,0.15);
+}
+
+.cloud.big {
+  background: #b71c1c;
+  color: white;
+  transform: scale(1.2);
+}
+
+.cloud.small {
+  background: #2e7d32;
+  color: white;
+  transform: scale(0.6);
+  opacity: 0.6;
+}
+
+.arrow {
+  font-size: 1.5em;
+}
+
+.co2-text {
+  text-align: center;
+  font-weight: bold;
+}
+
+/* ===== HABIT REMINDER ===== */
+
+.reminder-card {
+  text-align: center;
+}
+
+.reminder-box {
+  margin-top: 15px;
+  padding: 18px;
+  border-radius: 14px;
+  background: #fffde7;
+  border: 2px dashed #f9a825;
+  animation: float 3s ease-in-out infinite;
+}
+
+.bell {
+  font-size: 2em;
+  display: inline-block;
+  animation: bellShake 2.5s infinite;
+}
+
+@keyframes bellShake {
+  0%, 100% { transform: rotate(0); }
+  10% { transform: rotate(10deg); }
+  20% { transform: rotate(-10deg); }
+  30% { transform: rotate(6deg); }
+  40% { transform: rotate(-6deg); }
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+
+.reminder-box p {
+  font-weight: 600;
+  margin-top: 10px;
+  color: #5d4037;
+}
+
+
+
+
+

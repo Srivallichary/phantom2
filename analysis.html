@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Analysis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📊 Analysis</h1>
+<div class="grid">
+<div class="card">
+<h2>• Analysis</h2>
+<p>Units wasted: <b><span id="units">–</span></b></p>
+<p>Money lost: ₹<b><span id="cost">–</span></b></p>
+<p>Carbon: <b><span id="carbon">–</span></b> kg CO₂</p>
+<p id="summary"></p>
+</div>
+
+<div class="card">
+<h2>• Smart Decision</h2>
+<p id="decision">Waiting…</p>
+
+<p id="result"></p>
+</div>
+<div class="card">
+    <button onclick="goImpact()">See Impact</button>
+  </div>
+</div>
+</div>
+
+<script src="analysis.js"></script>
+</body>
+</html>
